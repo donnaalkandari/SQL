@@ -1,0 +1,13 @@
+request_id,received_date,channel,status,response_hours
+ rq-101 ,2026-06-01, WEB , Closed ,2
+RQ-102,2026-06-03,web,open,
+RQ-103,2026-06-04,Referral,Closed,4
+RQ-104,2026-06-08,Phone,Open,5
+RQ-105,2026-06-30,Web,Closed,0
+RQ-106,2026-07-01,Web,Open,12
+RQ-107,2026-07-02,Referral,Closed,1
+RQ-101,2026-07-04,Web,Open,6
+RQ-108,2026-02-30,Phone,Open,3
+RQ-109,2026-07-03,Web,Closed,
+,2026-07-03,Referral,Open,4
+RQ-110,2026-07-05,Carrier Pigeon,Open,1

@@ -1,0 +1,6 @@
+line_number,supplied_id,reason
+9,RQ-101,duplicate request ID
+10,RQ-108,invalid received date
+11,RQ-109,closed inquiry missing response time
+12,,invalid request ID
+13,RQ-110,unknown channel

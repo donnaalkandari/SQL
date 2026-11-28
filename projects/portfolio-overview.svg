@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="190" viewBox="0 0 960 190" role="img" aria-labelledby="t d">
+<title id="t">Operations and data portfolio summary</title><desc id="d">Sample checkpoints: 7 clean records, 180 fictional inquiries, 4 active intake requests, and 15 fictional client leads.</desc>
+<rect width="960" height="190" rx="17" fill="#11283d"/>
+<text x="27" y="41" fill="#eaf6fc" font-family="sans-serif" font-size="23" font-weight="700">Operations and data work samples</text>
+<text x="28" y="66" fill="#a7cfda" font-family="sans-serif" font-size="14">Fictional demonstration data · four project checkpoints</text>
+<g fill="#1c3b52"><rect x="26" y="85" width="211" height="79" rx="10"/><rect x="258" y="85" width="211" height="79" rx="10"/><rect x="490" y="85" width="211" height="79" rx="10"/><rect x="722" y="85" width="211" height="79" rx="10"/></g>
+<g fill="#9aead6" font-family="sans-serif" font-size="25" font-weight="700"><text x="43" y="121">7</text><text x="275" y="121">180</text><text x="507" y="121">4</text><text x="739" y="121">15</text></g>
+<g fill="#f0f7fa" font-family="sans-serif" font-size="14"><text x="43" y="145">Clean intake records</text><text x="275" y="145">Analytics inquiries</text><text x="507" y="145">Active intake requests</text><text x="739" y="145">Pipeline leads</text></g></svg>
