@@ -1,0 +1,7 @@
+source,page,course,kind,code,text,decision
+fictional-syllabus,2,WR101,objective,O1,Write a defensible thesis,canonical
+fictional-guide,4,WR101,objective,O1,write a defensible thesis,ignore_copy
+fictional-syllabus,2,WR101,objective,O2,Evaluate supporting evidence,canonical
+fictional-rubric,1,WR101,rubric,R1,Explain how evidence supports the thesis,needs_review
+fictional-guide,5,WR101,rubric,R1,List supporting evidence,needs_review
+fictional-rubric,1,WR101,rubric,R2,Use a consistent citation style,canonical
