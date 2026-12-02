@@ -8,6 +8,7 @@ Practical work samples for data entry, administrative operations, scheduling, an
 
 | Project | What it demonstrates | Tools |
 | --- | --- | --- |
+| [Course-document indexing](projects/course-document-index/) | Trace objectives and rubric rows to source pages, flag duplicates and conflicts, and document reviewer decisions. | Python, SQLite, SQL, CSV |
 | [Intake data quality](projects/sql-python-intake-quality/) | Validate a CSV, identify duplicates, record exceptions and use SQL to summarize results. Includes sample outputs and regression tests. | Python, SQLite, SQL, CSV |
 | [Operations analytics](projects/business-operations-analytics/) | Compare inquiries, bookings and response times by month, service and source. Export the filtered records. | HTML, JavaScript, CSV |
 | [Intake and follow-up](projects/intake-follow-up/) | Triage requests, update next actions and identify what is overdue from a sample work queue. | HTML, JavaScript |
